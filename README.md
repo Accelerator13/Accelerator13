@@ -1,41 +1,76 @@
-# Olá, eu sou o Alexandre! 👋 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a00f4,100:00c2ff&height=180&section=header&text=Alexandre%20Pereira&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desenvolvedor%20Front-End%20J%C3%BAnior&descAlignY=55&descSize=18" alt="Banner Alexandre Pereira" />
+</p>
 
-### 🚀 Sobre Mim
-Sou um entusiasta de tecnologia, estudante e focado em me tornar um Desenvolvedor Full-Stack. Atualmente, concilio o trabalho na área de vendas técnicas com o desenvolvimento de projetos práticos e transmissões ao vivo.
-
-- 🎓 Atualmente aprofundando conhecimentos em desenvolvimento web.
-- 🕹️ Apaixonado por hardware e gaming.
-- 📢 Criador de conteúdo/Streamer sob o handle **Accelerator13**.
-
-### 🛠️ Tecnologias e Ferramentas
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,git,linux,github,vscode,discord" />
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Front-end+Developer+em+forma%C3%A7%C3%A3o;HTML+%7C+CSS+%7C+JavaScript+%7C+Node.js;Criando+solu%C3%A7%C3%B5es+para+problemas+reais;Aberto+%C3%A0+primeira+oportunidade+como+dev!" alt="Typing SVG" />
   </a>
-</div>
-
-### 📂 Principais Projetos
-* **[Meu Portfólio](https://github.com/Accelerator13/Portifolho)** - Repositório central com meus projetos e evolução no código.
-* **Login Page** - Implementação de autenticação funcional com foco em UI/UX.
-
-### 📫 Como me encontrar
-<div align="left">
-  <a href="https://www.youtube.com/@Accelerator13" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://www.twitch.tv/accelerator_13" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
-  <a href="mailto:alexandregrande782@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-</div>
+</p>
 
 ---
 
+### 👨‍💻 Sobre mim
+
+Sou de **Uberlândia – MG** e estou em transição para a carreira de desenvolvimento. Hoje trabalho como **Consultor de Tecnologia** em uma loja de informática, e foi lá que comecei a programar para resolver problemas de verdade: criei ferramentas internas que a equipe de vendas usa no dia a dia.
+
+- 🎯 **Objetivo:** conquistar minha primeira vaga como **Desenvolvedor Front-End Júnior**, evoluindo para Full-Stack
+- 🎓 Cursando **Gestão da Tecnologia da Informação** (Unintese)
+- 🔧 Aprendendo agora: **Node.js** e boas práticas de back-end
+- 🖥️ Entusiasta de hardware, Linux e performance
+- 📺 Criador de conteúdo como **Accelerator13** (YouTube e Twitch)
+
+---
+
+### 🛠️ Tecnologias
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,git,github,linux,vscode&perline=8" alt="Tecnologias" />
+</p>
+
+---
+
+### 🚀 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| 🧾 **Sistema de Orçamentos** | Ferramenta interna usada pela equipe de vendas para montar e gerar orçamentos de forma rápida e padronizada. | HTML · CSS · JS |
+| 📦 **Controle de Estoque** | Sistema interno para acompanhar entradas, saídas e disponibilidade de produtos da loja. | HTML · CSS · JS |
+| 🔐 **Login Page** | Tela de autenticação funcional com foco em UI/UX e validação de formulário. | HTML · CSS · JS |
+| 🌐 **[Portfólio](https://github.com/Accelerator13/Portifolho)** | Meu portfólio pessoal com projetos e evolução no código. | HTML · CSS · JS |
+
+<!-- Dica: troque os nomes acima por links para os repositórios (ou demos na Netlify) de cada projeto -->
+
+---
+
+### 📊 Estatísticas
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Accelerator13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Accelerator13&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+</p>
+
+---
+
+### 📫 Vamos conversar?
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/alexandre-pereira1318xd" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:alexandregrande782@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.youtube.com/@Accelerator13" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.twitch.tv/accelerator_13" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
+</p>
+
 <details>
- <summary><b>Curiosidades e Setup 🛠️</b></summary>
- <ul>
-  <li><b>Sistema:</b> Entusiasta de distros Linux e performance de hardware.</li>
-  <li><b>Hobbies:</b> Lives, Animes e jogos</li>
-  <li><b>Objetivo 2026:</b> Consolidar minha carreira como Desenvolvedor Junior.</li>
- </ul>
+  <summary><b>🎮 Curiosidades e setup</b></summary>
+  <br>
+  <ul>
+    <li><b>Sistema:</b> fã de distros Linux e de tirar o máximo do hardware</li>
+    <li><b>Hobbies:</b> lives, animes e jogos</li>
+    <li><b>Meta 2026:</b> consolidar minha carreira como Desenvolvedor Júnior</li>
+  </ul>
 </details>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c2ff,100:6a00f4&height=100&section=footer" alt="Footer" />
 </p>
