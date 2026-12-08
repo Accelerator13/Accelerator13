@@ -12,7 +12,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Sou de **Uberlândia – MG** e estou em transição para a carreira de desenvolvimento. Hoje trabalho como **Consultor de Tecnologia** em uma loja de informática, e foi lá que comecei a programar para resolver problemas de verdade: criei ferramentas internas que a equipe de vendas usa no dia a dia.
+Sou de **Uberlândia – MG** e estou em transição para a carreira de desenvolvimento. Hoje trabalho como **Consultor de Tecnologia** em uma loja de informática, e foi lá que comecei a programar para resolver problemas de verdade: criei por conta própria ferramentas que uso no meu dia a dia de vendas.
 
 - 🎯 **Objetivo:** conquistar minha primeira vaga como **Desenvolvedor Front-End Júnior**, evoluindo para Full-Stack
 - 🎓 Cursando **Gestão da Tecnologia da Informação** (Unintese)
@@ -34,7 +34,7 @@ Sou de **Uberlândia – MG** e estou em transição para a carreira de desenvol
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| 🧾 **[Sistema de Orçamentos com IA](https://github.com/Accelerator13/Orcamento)** | Ferramenta usada pela equipe de vendas da loja: catálogo, montador de PC com checagem de compatibilidade, busca por CNPJ, PDF, envio pelo WhatsApp e mensagens geradas com IA. Testes automatizados. · [estudo de caso](https://portfolio-alexande051198.netlify.app/orcamento) | HTML · CSS · JS · Node.js · Express · Gemini |
+| 🧾 **[Sistema de Orçamentos com IA](https://github.com/Accelerator13/Orcamento)** | Projeto próprio, que uso no meu atendimento: catálogo, montador de PC com checagem de compatibilidade, busca por CNPJ, PDF, envio pelo WhatsApp e mensagens geradas com IA. Testes automatizados. · [estudo de caso](https://portfolio-alexande051198.netlify.app/orcamento) | HTML · CSS · JS · Node.js · Express · Gemini |
 | 📦 **[Controle de Estoque](https://github.com/Accelerator13/Estoque)** | App para celular que lê código de barras pela câmera, registra entradas e saídas, avisa estoque baixo e tem bloqueio por PIN. | HTML · CSS · JS |
 | ✅ **[Gerenciador de Tarefas](https://github.com/Accelerator13/Gerenciador_Tarefas)** | PWA instalável que funciona offline, com prioridades, filtros e tema escuro. · [testar online](https://accelerator13.github.io/Gerenciador_Tarefas/) | HTML · CSS · JS · PWA |
 | 🌐 **[Portfólio](https://portfolio-alexande051198.netlify.app/)** | Meu portfólio pessoal com todos os projetos e estudos de caso. | HTML · CSS · JS |
