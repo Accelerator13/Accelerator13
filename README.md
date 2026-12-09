@@ -34,11 +34,11 @@ Sou de **Uberlândia – MG** e estou em transição para a carreira de desenvol
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| 🧾 **[Sistema de Orçamentos com IA](https://github.com/Accelerator13/Orcamento)** | Projeto próprio, que uso no meu atendimento: catálogo, montador de PC com checagem de compatibilidade, busca por CNPJ, PDF, envio pelo WhatsApp e mensagens geradas com IA. Testes automatizados. · [estudo de caso](https://portfolio-alexande051198.netlify.app/orcamento) | HTML · CSS · JS · Node.js · Express · Gemini |
+| 🧾 **[Sistema de Orçamentos com IA](https://github.com/Accelerator13/Orcamento)** | Projeto próprio, que uso no meu atendimento: catálogo, montador de PC com checagem de compatibilidade, busca por CNPJ, PDF, envio pelo WhatsApp e mensagens geradas com IA. Testes automatizados. · [estudo de caso](https://accelerator13.github.io/Portfolio/orcamento) | HTML · CSS · JS · Node.js · Express · Gemini |
 | 📦 **[Controle de Estoque](https://github.com/Accelerator13/Estoque)** | App para celular que lê código de barras pela câmera, registra entradas e saídas, avisa estoque baixo e tem bloqueio por PIN. | HTML · CSS · JS |
 | ⚛️ **[Tarefas em React](https://github.com/Accelerator13/Tarefas-React)** | Meu gerenciador de tarefas refeito em React, com hooks, prazos com aviso de atraso, busca e ordenação. 11 testes automatizados e deploy automático pelo GitHub Actions. · [testar online](https://accelerator13.github.io/Tarefas-React/) | React · Vite · Vitest · GitHub Actions |
 | ✅ **[Gerenciador de Tarefas](https://github.com/Accelerator13/Gerenciador_Tarefas)** | PWA instalável que funciona offline, com prioridades, filtros e tema escuro. · [testar online](https://accelerator13.github.io/Gerenciador_Tarefas/) | HTML · CSS · JS · PWA |
-| 🌐 **[Portfólio](https://portfolio-alexande051198.netlify.app/)** | Meu portfólio pessoal com todos os projetos e estudos de caso. | HTML · CSS · JS |
+| 🌐 **[Portfólio](https://accelerator13.github.io/Portfolio/)** | Meu portfólio pessoal com todos os projetos e estudos de caso. | HTML · CSS · JS |
 
 ---
 
